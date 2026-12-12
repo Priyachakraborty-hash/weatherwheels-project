@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Before running the application, ensure you have the following installed:
+Before running the application, ensure you have the following installed(Mandatory)
 
 1. **Java 17 or higher**
    - Check: `java --version`
