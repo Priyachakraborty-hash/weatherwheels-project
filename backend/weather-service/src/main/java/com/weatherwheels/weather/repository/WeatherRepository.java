@@ -7,7 +7,7 @@ import org.springframework.stereotype.Repository;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
-
+//main
 @Repository
 public interface WeatherRepository extends JpaRepository<Weather, Long> {
     List<Weather> findByLocation(String location);
